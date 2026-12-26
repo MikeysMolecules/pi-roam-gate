@@ -1,0 +1,25 @@
+{
+  "name": "pi-roam-gate",
+  "version": "0.1.0",
+  "description": "Offline compatibility checker for Pi Roam, Pi Durable, and the move from @mariozechner packages to @earendil-works packages.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "pi-roam-gate": "./bin/pi-roam-gate.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/gate.test.mjs test/layer2.test.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ]
+}
